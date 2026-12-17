@@ -70,9 +70,9 @@ h1,h2,h3,.font-serif-jp { font-family:'Noto Serif JP',serif; }
 
 <!-- ヘッダー -->
 <header class="sticky top-0 z-40 bg-kinari/95 backdrop-blur-sm border-b border-gold-light/60 shadow-sm">
-  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-    <div class="flex justify-between items-center h-20">
-      <a href="#" class="flex items-center gap-3 group">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center gap-4 h-20">
+      <a href="#" class="flex items-center gap-3 group shrink-0 whitespace-nowrap">
         <img src="assets/logo.png" alt="" width="48" height="48" class="w-12 h-12 shrink-0">
         <div>
           <span class="block text-[10px] sm:text-xs text-forest font-medium tracking-widest">宅建士による空き家巡回管理</span>
@@ -80,7 +80,7 @@ h1,h2,h3,.font-serif-jp { font-family:'Noto Serif JP',serif; }
         </div>
       </a>
 
-      <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-sumi">
+      <nav class="hidden xl:flex items-center space-x-6 text-sm font-medium text-sumi whitespace-nowrap">
         <a href="#worries" class="hover:text-forest transition py-2">お悩み</a>
         <a href="#reasons" class="hover:text-forest transition py-2">選ばれる理由</a>
         <a href="#services" class="hover:text-forest transition py-2">巡回内容</a>
@@ -91,7 +91,7 @@ h1,h2,h3,.font-serif-jp { font-family:'Noto Serif JP',serif; }
       </nav>
 
       <!-- PC用CTA（開始タグが抜けていたため追加） -->
-      <div class="hidden lg:flex items-center gap-3">
+      <div class="hidden lg:flex lg:ml-auto xl:ml-0 items-center gap-3 shrink-0 whitespace-nowrap">
         <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line text-sm px-5 py-2.5 rounded-full">
           <i class="fa-brands fa-line text-lg"></i><span>LINEで無料相談</span>
         </a>
@@ -100,13 +100,13 @@ h1,h2,h3,.font-serif-jp { font-family:'Noto Serif JP',serif; }
         </a>
       </div>
 
-      <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-lg text-forest hover:bg-forest-pale focus:outline-none" aria-label="メニューを開く">
+      <button id="mobile-menu-btn" type="button" class="xl:hidden p-2.5 rounded-lg text-forest hover:bg-forest-pale focus:outline-none" aria-label="メニューを開く">
         <i class="fa-solid fa-bars text-2xl"></i>
       </button>
     </div>
   </div>
 
-  <div id="mobile-menu" class="hidden lg:hidden bg-kinari border-t border-gold-light/60 px-4 pt-3 pb-6 shadow-lg">
+  <div id="mobile-menu" class="hidden xl:hidden bg-kinari border-t border-gold-light/60 px-4 pt-3 pb-6 shadow-lg">
     <nav class="flex flex-col space-y-2 text-base font-medium">
       <a href="#worries" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-forest-pale">こんなお悩みありませんか？</a>
       <a href="#reasons" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-forest-pale">選ばれる3つの理由</a>
