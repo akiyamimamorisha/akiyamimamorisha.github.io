@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth scroll-pt-24">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6P9ZZFB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>コラム（空き家相談Q&amp;A）｜空き家見守り舍</title>
+<meta name="description" content="空き家のオーナー様からよくお聞きするお悩みに、空き家見守り舍がお答えするコラムです。">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" defer></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      forest: { DEFAULT:'#244736', light:'#33614B', dark:'#193326', pale:'#EEF3F0' },
+      kinari: { DEFAULT:'#F9F7F2', dark:'#EFECE3' },
+      terracotta: { DEFAULT:'#C26D4A', hover:'#A85A3A', light:'#F8EBE5' },
+      gold: { DEFAULT:'#B08D57', light:'#DFD3BE' },
+      line: { DEFAULT:'#06C755', hover:'#05B34C' },
+      sumi: '#2C2C2C'
+    },
+    fontFamily: { serif:['"Noto Serif JP"','serif'], sans:['"Noto Sans JP"','sans-serif'] }
+  } }
+}
+</script>
+<style type="text/tailwindcss">
+@layer components {
+  .eyebrow { @apply text-terracotta font-bold text-xs sm:text-sm tracking-widest uppercase; }
+  .h2 { @apply font-serif-jp text-2xl sm:text-3xl font-bold text-forest mt-2; }
+  .bar { @apply w-12 h-1 bg-gold mx-auto mt-4 rounded-full; }
+  .worry { @apply flex items-start gap-3.5 bg-white p-4 sm:p-5 rounded-xl border border-gold-light/50 shadow-sm text-sm sm:text-base font-medium text-sumi; }
+  .worry-ico { @apply w-7 h-7 rounded-lg bg-forest-pale text-forest flex items-center justify-center shrink-0 mt-0.5 text-sm; }
+  .hl { @apply text-forest font-bold underline decoration-gold/60 decoration-2 underline-offset-4; }
+  .reason { @apply bg-white rounded-2xl p-7 sm:p-8 shadow-md border border-gold-light/60 flex flex-col; }
+  .reason-no { @apply font-serif-jp text-sm font-bold text-terracotta bg-terracotta-light px-3.5 py-1 rounded-full; }
+  .reason-ico { @apply w-12 h-12 rounded-xl bg-forest-pale text-forest flex items-center justify-center text-2xl; }
+  .svc { @apply bg-kinari rounded-2xl p-6 border border-gold-light/60 hover:border-forest/40 transition shadow-sm; }
+  .svc-ico { @apply w-12 h-12 rounded-xl bg-forest text-white flex items-center justify-center text-xl mb-4 shadow-sm; }
+  .inc { @apply flex items-center gap-2.5 bg-kinari px-4 py-2.5 rounded-lg; }
+  .step { @apply bg-kinari rounded-2xl p-6 border border-gold-light/70 flex flex-col items-center text-center; }
+  .step-no { @apply w-12 h-12 rounded-full bg-forest text-white font-serif-jp font-bold flex items-center justify-center text-lg mb-4 shadow; }
+  .faq-item { @apply bg-white rounded-2xl border border-gold-light/70 shadow-sm overflow-hidden; }
+  .faq-trigger { @apply w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none; }
+  .field { @apply w-full px-4 py-3 rounded-xl bg-kinari border border-gold-light focus:border-forest focus:bg-white focus:outline-none transition text-sm; }
+  .req { @apply bg-terracotta text-white text-[10px] px-2 py-0.5 rounded ml-1; }
+  .opt { @apply bg-sumi/20 text-sumi text-[10px] px-2 py-0.5 rounded ml-1; }
+  .btn-line { @apply inline-flex items-center justify-center gap-2 bg-line hover:bg-line-hover text-white font-bold rounded-xl shadow-md transition; }
+  .btn-cta { @apply inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-hover text-white font-bold rounded-xl shadow-md transition; }
+}
+html { scroll-padding-top: calc(6rem + env(safe-area-inset-top, 0px)); }
+:root { box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
+body::before { content:''; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:#F9F7F2; z-index:45; }
+header.sticky { top:env(safe-area-inset-top,0px); }
+body { font-family:'Noto Sans JP',sans-serif; background:#F9F7F2; color:#2C2C2C; line-height:1.8; }
+h1,h2,h3,.font-serif-jp { font-family:'Noto Serif JP',serif; }
+.washi-bg { background-color:#F9F7F2; background-image:radial-gradient(#DFD3BE .5px,transparent .5px),radial-gradient(#DFD3BE .5px,#F9F7F2 .5px); background-size:24px 24px; background-position:0 0,12px 12px; }
+.faq-answer { max-height:0; overflow:hidden; transition:max-height .35s ease-out; }
+.faq-item.active .faq-answer { max-height:400px; }
+.faq-item.active .faq-icon { transform:rotate(180deg); }
+</style>
+<style>
+.article h2 { font-family:'Noto Serif JP',serif; font-weight:700; color:#244736; font-size:1.3rem; margin:2.6rem 0 1rem; padding-left:.9rem; border-left:4px solid #B08D57; line-height:1.5; }
+@media (min-width:640px){ .article h2 { font-size:1.5rem; } }
+.article p { margin:0 0 1.1rem; }
+.article ul, .article ol { margin:0 0 1.3rem; padding-left:1.4rem; }
+.article ul { list-style:disc; } .article ol { list-style:decimal; }
+.article li { margin:.35rem 0; }
+.article li::marker { color:#B08D57; }
+.article strong { color:#244736; }
+.article a { color:#244736; text-decoration:underline; text-decoration-color:rgba(176,141,87,.6); text-underline-offset:3px; }
+.article .q-box { background:#EEF3F0; border-radius:1rem; padding:1.25rem 1.4rem; margin:0 0 1.3rem; }
+.article .note { font-size:.8rem; color:rgba(44,44,44,.7); }
+.article .sources li { font-size:.85rem; }
+</style>
+</head>
+<body class="antialiased selection:bg-forest selection:text-white">
+
+<header class="sticky top-0 z-40 bg-kinari/95 backdrop-blur-sm border-b border-gold-light/60 shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <a href="../" class="flex items-center gap-3 group">
+        <div class="w-11 h-11 rounded-lg bg-forest flex items-center justify-center text-white shadow-sm group-hover:bg-forest-light transition">
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V19a1 1 0 001 1h12a1 1 0 001-1V9.5"/><path d="M12 20v-6"/><path d="M9.5 14.5C9.5 13 12 11 12 11s2.5 2 2.5 3.5a2.5 2.5 0 01-5 0z" fill="currentColor" fill-opacity="0.2"/></svg>
+        </div>
+        <div>
+          <span class="block text-[10px] sm:text-xs text-forest font-medium tracking-widest">宅建士による空き家巡回管理</span>
+          <span class="font-serif-jp text-xl sm:text-2xl font-bold text-forest tracking-wider">空き家見守り舍</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-sumi">
+        <a href="../#services" class="hover:text-forest transition py-2">巡回内容</a>
+        <a href="../#pricing" class="hover:text-forest transition py-2">料金プラン</a>
+        <a href="../#faq" class="hover:text-forest transition py-2">よくある質問</a>
+        <a href="../columns/" class="text-forest font-bold transition py-2">コラム</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line text-sm px-5 py-2.5 rounded-full"><i class="fa-brands fa-line text-lg"></i><span>LINEで無料相談</span></a>
+        <a href="../#contact" class="btn-cta text-sm px-4 py-2.5 rounded-lg"><i class="fa-regular fa-envelope"></i><span>無料お見積り</span></a>
+      </div>
+      <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-lg text-forest hover:bg-forest-pale focus:outline-none" aria-label="メニューを開く"><i class="fa-solid fa-bars text-2xl"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-kinari border-t border-gold-light/60 px-4 pt-3 pb-6 shadow-lg">
+    <nav class="flex flex-col space-y-2 text-base font-medium">
+      <a href="../" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">トップページ</a>
+      <a href="../#services" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">サービス内容・巡回メニュー</a>
+      <a href="../#pricing" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">料金プラン</a>
+      <a href="../#faq" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">よくある質問</a>
+      <a href="../columns/" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">コラム（空き家相談Q&amp;A）</a>
+    </nav>
+    <div class="mt-4 pt-4 border-t border-gold-light/50 grid grid-cols-2 gap-3">
+      <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line py-3 rounded-lg text-sm"><i class="fa-brands fa-line text-lg"></i>LINEで相談</a>
+      <a href="../#contact" class="btn-cta py-3 rounded-lg text-sm"><i class="fa-regular fa-envelope"></i>Web相談</a>
+    </div>
+  </div>
+</header>
+
+<main class="washi-bg py-12 sm:py-20">
+  <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="text-center mb-10">
+      <span class="eyebrow">COLUMN</span>
+      <h1 class="h2">コラム（空き家相談Q&amp;A）</h1>
+      <div class="bar"></div>
+      <p class="text-sm text-sumi/80 mt-5">空き家のオーナー様からよくお聞きするお悩みに、空き家見守り舍がお答えします。</p>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <a href="mansion-kushitsu.html" class="block bg-white rounded-2xl p-6 border border-gold-light/60 shadow-sm hover:border-forest/40 hover:shadow-md transition">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-10 h-10 rounded-xl bg-forest-pale text-forest flex items-center justify-center text-lg shrink-0"><i class="fa-solid fa-building"></i></div>
+          <span class="text-xs text-sumi/60">2026年12月17日</span>
+        </div>
+        <h3 class="font-serif-jp font-bold text-forest text-base sm:text-lg leading-snug mb-2">【空き家相談Q&amp;A】投資用マンションを空室のままにしていい？｜空き部屋のリスクと対策</h3>
+        <p class="text-xs sm:text-sm text-sumi/80 leading-relaxed">マンションの空き部屋には、水もれやにおいなど特有のリスクがあります。住んでいなくてもできる対策をお答えします。</p>
+        <span class="inline-block mt-3 text-sm font-bold text-terracotta">続きを読む <i class="fa-solid fa-arrow-right text-xs"></i></span>
+      </a>
+      <a href="souzoku-jikka-enpou.html" class="block bg-white rounded-2xl p-6 border border-gold-light/60 shadow-sm hover:border-forest/40 hover:shadow-md transition">
+        <div class="flex items-center gap-3 mb-3">
+          <div class="w-10 h-10 rounded-xl bg-forest-pale text-forest flex items-center justify-center text-lg shrink-0"><i class="fa-solid fa-house-chimney"></i></div>
+          <span class="text-xs text-sumi/60">2026年12月16日</span>
+        </div>
+        <h3 class="font-serif-jp font-bold text-forest text-base sm:text-lg leading-snug mb-2">【空き家相談Q&amp;A】相続した実家が遠方で管理できない｜放置するとどうなる？</h3>
+        <p class="text-xs sm:text-sm text-sumi/80 leading-relaxed">誰も住まない家は、思っている以上に早く傷みます。放置したときのリスクと、2023年の法改正で変わった固定資産税のことをお答えします。</p>
+        <span class="inline-block mt-3 text-sm font-bold text-terracotta">続きを読む <i class="fa-solid fa-arrow-right text-xs"></i></span>
+      </a>
+    </div>
+  </div>
+</main>
+<footer class="bg-forest-dark text-white/85 pt-14 pb-24 sm:pb-12 border-t border-gold/30">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+      <div class="md:col-span-6">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-lg bg-forest-light flex items-center justify-center text-white"><i class="fa-solid fa-house-chimney text-lg"></i></div>
+          <div>
+            <span class="block text-[11px] text-gold-light tracking-wider">宅建士による空き家見守り・巡回管理</span>
+            <span class="font-serif-jp text-xl font-bold text-white tracking-wider">空き家見守り舍</span>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-white/75 leading-relaxed mb-4 max-w-md">大切な思い出の詰まったご自宅を、国家資格「宅地建物取引士」の目で丁寧に見守ります。定期巡回から将来の不動産活用まで、安心してお任せください。</p>
+      </div>
+      <div class="md:col-span-3">
+        <h4 class="font-serif-jp font-bold text-white text-sm mb-4">メニュー</h4>
+        <ul class="space-y-2.5 text-xs sm:text-sm text-white/75">
+          <li><a href="../" class="hover:text-gold-light transition">トップページ</a></li>
+          <li><a href="../#services" class="hover:text-gold-light transition">サービス内容・巡回メニュー</a></li>
+          <li><a href="../#pricing" class="hover:text-gold-light transition">料金プラン</a></li>
+          <li><a href="../#faq" class="hover:text-gold-light transition">よくある質問</a></li>
+          <li><a href="../columns/" class="hover:text-gold-light transition">コラム（空き家相談Q&amp;A）</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h4 class="font-serif-jp font-bold text-white text-sm mb-4">ご相談・お問い合わせ</h4>
+        <div class="space-y-3">
+          <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line w-full py-3 px-4 text-sm shadow-none"><i class="fa-brands fa-line text-lg"></i><span>公式LINEで相談</span></a>
+          <a href="../#contact" class="btn-cta w-full py-3 px-4 text-sm shadow-none"><i class="fa-regular fa-envelope"></i><span>Web無料お見積り</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="pt-6 text-center text-xs text-white/60"><p>&copy; <span id="current-year"></span> 空き家見守り舍（あきやみまもりしゃ） All Rights Reserved.</p></div>
+  </div>
+</footer>
+
+<div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-sm border-t border-gold-light p-2.5 shadow-lg grid grid-cols-2 gap-2.5" style="padding-bottom:calc(.625rem + env(safe-area-inset-bottom,0px))">
+  <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line py-3 text-xs shadow-sm gap-1.5"><i class="fa-brands fa-line text-lg"></i><span>LINEで気軽相談</span></a>
+  <a href="../#contact" class="btn-cta py-3 text-xs shadow-sm gap-1.5"><i class="fa-regular fa-envelope text-sm"></i><span>無料お見積り</span></a>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('current-year').textContent = new Date().getFullYear();
+  const menu = document.getElementById('mobile-menu');
+  document.getElementById('mobile-menu-btn').addEventListener('click', () => menu.classList.toggle('hidden'));
+});
+</script>
+
+</body>
+</html>
