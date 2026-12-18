@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="zh-Hans" class="scroll-smooth scroll-pt-24">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6P9ZZFB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>日本空置房屋巡查与管理｜空き家見守り舍</title>
+<meta name="description" content="您在日本有房产，正在等待出售或出租的时机吗？空き家見守り舍每月一次代您上门查看空置房屋，并用照片向您报告。">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" defer></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      forest: { DEFAULT:'#244736', light:'#33614B', dark:'#193326', pale:'#EEF3F0' },
+      kinari: { DEFAULT:'#F9F7F2', dark:'#EFECE3' },
+      terracotta: { DEFAULT:'#C26D4A', hover:'#A85A3A', light:'#F8EBE5' },
+      gold: { DEFAULT:'#B08D57', light:'#DFD3BE' },
+      line: { DEFAULT:'#06C755', hover:'#05B34C' },
+      sumi: '#2C2C2C'
+    },
+    fontFamily: { serif:['"Noto Serif JP"','serif'], sans:['"Noto Sans JP"','sans-serif'] }
+  } }
+}
+</script>
+<style type="text/tailwindcss">
+@layer components {
+  .eyebrow { @apply text-terracotta font-bold text-xs sm:text-sm tracking-widest uppercase; }
+  .h2 { @apply font-serif-jp text-2xl sm:text-3xl font-bold text-forest mt-2; }
+  .bar { @apply w-12 h-1 bg-gold mx-auto mt-4 rounded-full; }
+  .worry { @apply flex items-start gap-3.5 bg-white p-4 sm:p-5 rounded-xl border border-gold-light/50 shadow-sm text-sm sm:text-base font-medium text-sumi; }
+  .worry-ico { @apply w-7 h-7 rounded-lg bg-forest-pale text-forest flex items-center justify-center shrink-0 mt-0.5 text-sm; }
+  .hl { @apply text-forest font-bold underline decoration-gold/60 decoration-2 underline-offset-4; }
+  .reason { @apply bg-white rounded-2xl p-7 sm:p-8 shadow-md border border-gold-light/60 flex flex-col; }
+  .reason-no { @apply font-serif-jp text-sm font-bold text-terracotta bg-terracotta-light px-3.5 py-1 rounded-full; }
+  .reason-ico { @apply w-12 h-12 rounded-xl bg-forest-pale text-forest flex items-center justify-center text-2xl; }
+  .svc { @apply bg-kinari rounded-2xl p-6 border border-gold-light/60 hover:border-forest/40 transition shadow-sm; }
+  .svc-ico { @apply w-12 h-12 rounded-xl bg-forest text-white flex items-center justify-center text-xl mb-4 shadow-sm; }
+  .inc { @apply flex items-center gap-2.5 bg-kinari px-4 py-2.5 rounded-lg; }
+  .step { @apply bg-kinari rounded-2xl p-6 border border-gold-light/70 flex flex-col items-center text-center; }
+  .step-no { @apply w-12 h-12 rounded-full bg-forest text-white font-serif-jp font-bold flex items-center justify-center text-lg mb-4 shadow; }
+  .faq-item { @apply bg-white rounded-2xl border border-gold-light/70 shadow-sm overflow-hidden; }
+  .faq-trigger { @apply w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none; }
+  .field { @apply w-full px-4 py-3 rounded-xl bg-kinari border border-gold-light focus:border-forest focus:bg-white focus:outline-none transition text-sm; }
+  .req { @apply bg-terracotta text-white text-[10px] px-2 py-0.5 rounded ml-1; }
+  .opt { @apply bg-sumi/20 text-sumi text-[10px] px-2 py-0.5 rounded ml-1; }
+  .btn-line { @apply inline-flex items-center justify-center gap-2 bg-line hover:bg-line-hover text-white font-bold rounded-xl shadow-md transition; }
+  .btn-cta { @apply inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-hover text-white font-bold rounded-xl shadow-md transition; }
+}
+html { scroll-padding-top: calc(6rem + env(safe-area-inset-top, 0px)); }
+:root { box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
+body::before { content:''; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:#F9F7F2; z-index:45; }
+header.sticky { top:env(safe-area-inset-top,0px); }
+body { font-family:'Noto Sans SC','Noto Sans JP',sans-serif; background:#F9F7F2; color:#2C2C2C; line-height:1.8; }
+h1,h2,h3,.font-serif-jp { font-family:'Noto Serif JP',serif; }
+.washi-bg { background-color:#F9F7F2; background-image:radial-gradient(#DFD3BE .5px,transparent .5px),radial-gradient(#DFD3BE .5px,#F9F7F2 .5px); background-size:24px 24px; background-position:0 0,12px 12px; }
+.faq-answer { max-height:0; overflow:hidden; transition:max-height .35s ease-out; }
+.faq-item.active .faq-answer { max-height:400px; }
+.faq-item.active .faq-icon { transform:rotate(180deg); }
+</style>
+<style>
+.article h2 { font-family:'Noto Serif JP',serif; font-weight:700; color:#244736; font-size:1.3rem; margin:2.6rem 0 1rem; padding-left:.9rem; border-left:4px solid #B08D57; line-height:1.5; }
+@media (min-width:640px){ .article h2 { font-size:1.5rem; } }
+.article p { margin:0 0 1.1rem; }
+.article ul, .article ol { margin:0 0 1.3rem; padding-left:1.4rem; }
+.article ul { list-style:disc; } .article ol { list-style:decimal; }
+.article li { margin:.35rem 0; }
+.article li::marker { color:#B08D57; }
+.article strong { color:#244736; }
+.article a { color:#244736; text-decoration:underline; text-decoration-color:rgba(176,141,87,.6); text-underline-offset:3px; }
+.article .q-box { background:#EEF3F0; border-radius:1rem; padding:1.25rem 1.4rem; margin:0 0 1.3rem; }
+.article .note { font-size:.8rem; color:rgba(44,44,44,.7); }
+.article .sources li { font-size:.85rem; }
+</style>
+<style>
+.zh p { margin:0 0 1.2rem; }
+.zh h2 { font-family:'Noto Sans SC',sans-serif; font-weight:700; color:#244736; font-size:1.35rem; margin:2.4rem 0 1rem; padding-left:.9rem; border-left:4px solid #B08D57; line-height:1.5; }
+@media (min-width:640px){ .zh h2 { font-size:1.6rem; } }
+.zh ol { list-style:decimal; padding-left:1.5rem; margin:0 0 1.3rem; }
+.zh li { margin:.6rem 0; }
+.zh li::marker { color:#B08D57; font-weight:700; }
+.zh .price { background:#EEF3F0; border-radius:1rem; padding:1.3rem 1.4rem; margin:0 0 1.3rem; }
+.zh .note { font-size:.95rem; color:rgba(44,44,44,.75); }
+</style>
+<link rel="alternate" hreflang="ja" href="https://akiyamimamorisha.github.io/">
+<link rel="alternate" hreflang="zh-Hans" href="https://akiyamimamorisha.github.io/zh/">
+</head>
+<body class="antialiased selection:bg-forest selection:text-white">
+
+<header class="sticky top-0 z-40 bg-kinari/95 backdrop-blur-sm border-b border-gold-light/60 shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <a href="./" class="flex items-center gap-3 group">
+        <img src="../assets/logo.png" alt="" width="48" height="48" class="w-12 h-12 shrink-0">
+        <div>
+          <span class="block text-[11px] sm:text-xs text-forest font-medium tracking-widest">日本空置房屋巡查与管理</span>
+          <span class="font-serif-jp text-xl sm:text-2xl font-bold text-forest tracking-wider">空き家見守り舍</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-sumi">
+        <a href="#service" class="hover:text-forest transition py-2">巡查内容</a>
+        <a href="#price" class="hover:text-forest transition py-2">费用</a>
+        <a href="#contact-zh" class="hover:text-forest transition py-2">联系方式</a>
+        <a href="../" class="hover:text-forest transition py-2">日本語</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="../#contact" class="btn-cta text-sm px-4 py-2.5 rounded-lg"><i class="fa-regular fa-envelope"></i><span>咨询表单</span></a>
+      </div>
+      <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-lg text-forest hover:bg-forest-pale focus:outline-none" aria-label="打开菜单"><i class="fa-solid fa-bars text-2xl"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-kinari border-t border-gold-light/60 px-4 pt-3 pb-6 shadow-lg">
+    <nav class="flex flex-col space-y-2 text-lg font-medium">
+      <a href="#service" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-forest-pale">巡查内容</a>
+      <a href="#price" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-forest-pale">费用</a>
+      <a href="#contact-zh" class="mobile-link px-3 py-2.5 rounded-lg hover:bg-forest-pale">联系方式</a>
+      <a href="../" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">日本語ページ</a>
+    </nav>
+  </div>
+</header>
+
+<main class="washi-bg py-10 sm:py-16">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <article class="zh bg-white rounded-2xl shadow-md border border-gold-light/60 p-6 sm:p-10 text-lg sm:text-xl text-sumi leading-loose">
+      <h1 class="text-2xl sm:text-3xl font-bold text-forest leading-snug mb-6">日本房产空置期间的<br>巡查与管理</h1>
+
+      <p>您在日本有房产，<br>正在等待合适的时机<br>出售或出租吗？</p>
+      <p>人不在日本，<br>房子一直空着，<br>难免让人担心。</p>
+      <p><strong class="text-forest">空き家見守り舍</strong><br>每月一次，代您上门查看，<br>并用照片向您报告。</p>
+
+      <h2 id="service">每次巡查的内容</h2>
+      <ol>
+        <li>开窗通风、换气，<br>防止发霉</li>
+        <li>打开水龙头放水，<br>防止异味和虫害</li>
+        <li>整理信箱，<br>重要邮件转寄给您</li>
+        <li>简单清扫，<br>查看庭院草木</li>
+        <li>检查房屋内外<br>（漏雨、墙面裂缝、门窗锁等）</li>
+        <li>巡查后3天内，<br>发送带照片的报告</li>
+      </ol>
+
+      <h2 id="price">费用</h2>
+      <div class="price">
+        <p class="!mb-2">月度巡查（每月1次）</p>
+        <p class="!mb-2 text-2xl sm:text-3xl font-bold text-forest">每月 8,800日元<span class="text-base sm:text-lg font-medium">（含税）</span></p>
+        <p class="!mb-0">＋ 交通费（按实际费用）</p>
+      </div>
+      <p>初始费用、手续费：0日元<br>独栋、公寓同一价格<br>（建筑面积约150㎡以内）</p>
+      <p>居住在海外的客户，<br>需从6个月起申请，<br>首次一次性预付6个月费用：<br><strong class="text-forest">52,800日元（含税）</strong><br>交通费另计。</p>
+      <p>满6个月后，<br>提前一个月告知即可解约。</p>
+
+      <h2>等待出售或出租期间，<br class="sm:hidden">也欢迎咨询</h2>
+      <p>“房子空着，<br class="sm:hidden">需要注意什么？”<br>“出售或出租之前，<br class="sm:hidden">要做好哪些准备？”</p>
+      <p>这些问题都可以<br class="sm:hidden">先和我们聊聊。</p>
+      <p class="note">※ 我们不从事房屋买卖、租赁的中介业务。<br>需要正式出售或出租时，<br>我们可以为您介绍专业的房地产公司。</p>
+
+      <h2 id="contact-zh">联系方式</h2>
+      <p>请通过本网站的咨询表单<br>与我们联系。<br>可以用中文填写。</p>
+      <p><a href="../#contact" class="btn-cta px-6 py-3.5 text-lg w-full sm:w-auto"><i class="fa-regular fa-envelope"></i><span>打开咨询表单</span></a></p>
+      <p>LINE ID：@912chihk</p>
+      <p class="note">※ 在中国大陆可能无法使用LINE，<br>请使用咨询表单。</p>
+    </article>
+    <div class="mt-6 text-center"><a href="../" class="text-base text-forest font-bold hover:underline"><i class="fa-solid fa-arrow-left mr-1"></i>日本語ページへ</a></div>
+  </div>
+</main>
+
+<footer class="bg-forest-dark text-white/85 pt-12 pb-24 sm:pb-12 border-t border-gold/30">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+    <div class="flex items-center justify-center gap-3 mb-4">
+      <div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center shrink-0"><img src="../assets/logo.png" alt="" width="32" height="32" class="w-8 h-8"></div>
+      <span class="font-serif-jp text-xl font-bold text-white tracking-wider">空き家見守り舍</span>
+    </div>
+    <p class="text-sm text-white/75 mb-6">日本空置房屋巡查与管理</p>
+    <div class="pt-6 border-t border-white/15 text-xs text-white/60"><p>&copy; <span id="current-year"></span> 空き家見守り舍（あきやみまもりしゃ） All Rights Reserved.</p></div>
+  </div>
+</footer>
+
+<div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-sm border-t border-gold-light p-2.5 shadow-lg" style="padding-bottom:calc(.625rem + env(safe-area-inset-bottom,0px))">
+  <a href="../#contact" class="btn-cta w-full py-3 text-sm shadow-sm gap-1.5"><i class="fa-regular fa-envelope text-sm"></i><span>咨询表单（可用中文填写）</span></a>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('current-year').textContent = new Date().getFullYear();
+  const menu = document.getElementById('mobile-menu');
+  document.getElementById('mobile-menu-btn').addEventListener('click', () => menu.classList.toggle('hidden'));
+  document.querySelectorAll('.mobile-link').forEach(a => a.addEventListener('click', () => menu.classList.add('hidden')));
+});
+</script>
+
+</body>
+</html>
