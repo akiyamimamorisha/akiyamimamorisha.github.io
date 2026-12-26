@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="ja" class="scroll-smooth scroll-pt-24">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T6P9ZZFB"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>【空き家相談Q&amp;A】冬の空き家、水道管が凍って破れる前に｜空き家見守り舎</title>
+<meta name="description" content="冬の空き家は水道管が凍りやすくなります。一戸建てとマンションに分けて、凍りやすい場所、できる予防、凍ったときの対処を空き家見守り舎がお答えします。">
+<script src="https://cdn.tailwindcss.com/3.4.17"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js" defer></script>
+<script>
+tailwind.config = {
+  theme: { extend: {
+    colors: {
+      forest: { DEFAULT:'#244736', light:'#33614B', dark:'#193326', pale:'#EEF3F0' },
+      kinari: { DEFAULT:'#F9F7F2', dark:'#EFECE3' },
+      terracotta: { DEFAULT:'#C26D4A', hover:'#A85A3A', light:'#F8EBE5' },
+      gold: { DEFAULT:'#B08D57', light:'#DFD3BE' },
+      line: { DEFAULT:'#06C755', hover:'#05B34C' },
+      sumi: '#2C2C2C'
+    },
+    fontFamily: { serif:['"Noto Serif JP"','serif'], sans:['"Noto Sans JP"','sans-serif'] }
+  } }
+}
+</script>
+<style type="text/tailwindcss">
+@layer components {
+  .eyebrow { @apply text-terracotta font-bold text-xs sm:text-sm tracking-widest uppercase; }
+  .h2 { @apply font-serif-jp text-2xl sm:text-3xl font-bold text-forest mt-2; }
+  .bar { @apply w-12 h-1 bg-gold mx-auto mt-4 rounded-full; }
+  .worry { @apply flex items-start gap-3.5 bg-white p-4 sm:p-5 rounded-xl border border-gold-light/50 shadow-sm text-sm sm:text-base font-medium text-sumi; }
+  .worry-ico { @apply w-7 h-7 rounded-lg bg-forest-pale text-forest flex items-center justify-center shrink-0 mt-0.5 text-sm; }
+  .hl { @apply text-forest font-bold underline decoration-gold/60 decoration-2 underline-offset-4; }
+  .reason { @apply bg-white rounded-2xl p-7 sm:p-8 shadow-md border border-gold-light/60 flex flex-col; }
+  .reason-no { @apply font-serif-jp text-sm font-bold text-terracotta bg-terracotta-light px-3.5 py-1 rounded-full; }
+  .reason-ico { @apply w-12 h-12 rounded-xl bg-forest-pale text-forest flex items-center justify-center text-2xl; }
+  .svc { @apply bg-kinari rounded-2xl p-6 border border-gold-light/60 hover:border-forest/40 transition shadow-sm; }
+  .svc-ico { @apply w-12 h-12 rounded-xl bg-forest text-white flex items-center justify-center text-xl mb-4 shadow-sm; }
+  .inc { @apply flex items-center gap-2.5 bg-kinari px-4 py-2.5 rounded-lg; }
+  .step { @apply bg-kinari rounded-2xl p-6 border border-gold-light/70 flex flex-col items-center text-center; }
+  .step-no { @apply w-12 h-12 rounded-full bg-forest text-white font-serif-jp font-bold flex items-center justify-center text-lg mb-4 shadow; }
+  .faq-item { @apply bg-white rounded-2xl border border-gold-light/70 shadow-sm overflow-hidden; }
+  .faq-trigger { @apply w-full px-6 py-5 text-left flex items-center justify-between gap-4 focus:outline-none; }
+  .field { @apply w-full px-4 py-3 rounded-xl bg-kinari border border-gold-light focus:border-forest focus:bg-white focus:outline-none transition text-sm; }
+  .req { @apply bg-terracotta text-white text-[10px] px-2 py-0.5 rounded ml-1; }
+  .opt { @apply bg-sumi/20 text-sumi text-[10px] px-2 py-0.5 rounded ml-1; }
+  .btn-line { @apply inline-flex items-center justify-center gap-2 bg-line hover:bg-line-hover text-white font-bold rounded-xl shadow-md transition; }
+  .btn-cta { @apply inline-flex items-center justify-center gap-2 bg-terracotta hover:bg-terracotta-hover text-white font-bold rounded-xl shadow-md transition; }
+}
+html { scroll-padding-top: calc(6rem + env(safe-area-inset-top, 0px)); }
+:root { box-sizing:border-box; padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px); }
+body::before { content:''; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); background:#F9F7F2; z-index:45; }
+header.sticky { top:env(safe-area-inset-top,0px); }
+body { font-family:'Noto Sans JP',sans-serif; background:#F9F7F2; color:#2C2C2C; line-height:1.8; }
+h1,h2,h3,.font-serif-jp { font-family:'Noto Serif JP',serif; }
+.washi-bg { background-color:#F9F7F2; background-image:radial-gradient(#DFD3BE .5px,transparent .5px),radial-gradient(#DFD3BE .5px,#F9F7F2 .5px); background-size:24px 24px; background-position:0 0,12px 12px; }
+.faq-answer { max-height:0; overflow:hidden; transition:max-height .35s ease-out; }
+.faq-item.active .faq-answer { max-height:400px; }
+.faq-item.active .faq-icon { transform:rotate(180deg); }
+</style>
+<style>
+.article h2 { font-family:'Noto Serif JP',serif; font-weight:700; color:#244736; font-size:1.3rem; margin:2.6rem 0 1rem; padding-left:.9rem; border-left:4px solid #B08D57; line-height:1.5; }
+@media (min-width:640px){ .article h2 { font-size:1.5rem; } }
+.article p { margin:0 0 1.1rem; }
+.article ul, .article ol { margin:0 0 1.3rem; padding-left:1.4rem; }
+.article ul { list-style:disc; } .article ol { list-style:decimal; }
+.article li { margin:.35rem 0; }
+.article li::marker { color:#B08D57; }
+.article strong { color:#244736; }
+.article a { color:#244736; text-decoration:underline; text-decoration-color:rgba(176,141,87,.6); text-underline-offset:3px; }
+.article .q-box { background:#EEF3F0; border-radius:1rem; padding:1.25rem 1.4rem; margin:0 0 1.3rem; }
+.article .note { font-size:.8rem; color:rgba(44,44,44,.7); }
+.article .sources li { font-size:.85rem; }
+.article h3 { font-weight:700; color:#33614B; font-size:1.1rem; margin:1.6rem 0 .6rem; }
+.article-lg .note { font-size:.85rem; }
+</style>
+</head>
+<body class="antialiased selection:bg-forest selection:text-white">
+
+<header class="sticky top-0 z-40 bg-kinari/95 backdrop-blur-sm border-b border-gold-light/60 shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between items-center h-20">
+      <a href="../" class="flex items-center gap-3 group">
+        <img src="../assets/logo.png" alt="" width="48" height="48" class="w-12 h-12 shrink-0">
+        <div>
+          <span class="block text-[10px] sm:text-xs text-forest font-medium tracking-widest">宅建士による空き家巡回管理</span>
+          <span class="font-serif-jp text-xl sm:text-2xl font-bold text-forest tracking-wider">空き家見守り舎</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-sumi">
+        <a href="../#services" class="hover:text-forest transition py-2">巡回内容</a>
+        <a href="../#pricing" class="hover:text-forest transition py-2">料金プラン</a>
+        <a href="../#faq" class="hover:text-forest transition py-2">よくある質問</a>
+        <a href="../columns/" class="text-forest font-bold transition py-2">コラム</a>
+        <a href="../zh/" lang="zh-Hans" class="hover:text-forest transition py-2">中文</a>
+      </nav>
+      <div class="hidden lg:flex items-center gap-3">
+        <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line text-sm px-5 py-2.5 rounded-full"><i class="fa-brands fa-line text-lg"></i><span>LINEで無料相談</span></a>
+        <a href="../#contact" class="btn-cta text-sm px-4 py-2.5 rounded-lg"><i class="fa-regular fa-envelope"></i><span>無料お見積り</span></a>
+      </div>
+      <button id="mobile-menu-btn" type="button" class="lg:hidden p-2.5 rounded-lg text-forest hover:bg-forest-pale focus:outline-none" aria-label="メニューを開く"><i class="fa-solid fa-bars text-2xl"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-kinari border-t border-gold-light/60 px-4 pt-3 pb-6 shadow-lg">
+    <nav class="flex flex-col space-y-2 text-base font-medium">
+      <a href="../" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">トップページ</a>
+      <a href="../#services" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">サービス内容・巡回メニュー</a>
+      <a href="../#pricing" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">料金プラン</a>
+      <a href="../#faq" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">よくある質問</a>
+      <a href="../columns/" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">コラム（空き家相談Q&amp;A）</a>
+      <a href="../zh/" lang="zh-Hans" class="px-3 py-2.5 rounded-lg hover:bg-forest-pale">中文（中国語のご案内）</a>
+    </nav>
+    <div class="mt-4 pt-4 border-t border-gold-light/50 grid grid-cols-2 gap-3">
+      <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line py-3 rounded-lg text-sm"><i class="fa-brands fa-line text-lg"></i>LINEで相談</a>
+      <a href="../#contact" class="btn-cta py-3 rounded-lg text-sm"><i class="fa-regular fa-envelope"></i>Web相談</a>
+    </div>
+  </div>
+</header>
+
+<main class="washi-bg py-10 sm:py-16">
+  <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+    <nav class="text-xs text-sumi/70 mb-5"><a href="../" class="hover:text-forest">トップ</a> <span class="mx-1">›</span> <a href="../columns/" class="hover:text-forest">コラム</a></nav>
+    <article class="bg-white rounded-2xl shadow-md border border-gold-light/60 p-5 sm:p-10">
+      <span class="eyebrow">空き家相談Q&amp;A</span>
+      <h1 class="font-serif-jp text-2xl sm:text-3xl font-bold text-forest leading-snug mt-2 mb-3">【空き家相談Q&amp;A】冬の空き家、水道管が凍って破れる前に｜できる予防と見守りのポイント</h1>
+      <p class="text-sm text-sumi/60 mb-6"><time datetime="2027-01-01">2027年1月1日</time>　回答：空き家見守り舎</p>
+      <div class="article article-lg text-base sm:text-lg text-sumi leading-loose">
+        <h2>はじめに</h2>
+        <p>冬の朝、冷え込みが強い日。</p>
+        <p>人が住んでいる家なら、毎日水を使うので、水道管の水は流れています。</p>
+        <p>でも、空き家では水が何日も止まったまま。<br>そのため、冬は水道管が凍りやすくなります。</p>
+        <p>今回は、冬の空き家で心配な「水道の凍結」について、よくあるご相談をもとにお答えします。</p>
+        <p class="note">※ご相談内容は、オーナー様からよくお聞きするお悩みをもとに作成した例です。</p>
+
+        <h2>ご相談（よくある相談の例）</h2>
+        <div class="q-box">
+          <p><strong>Q.</strong> 父が施設に入り、実家が空き家になりました。</p>
+          <p>私は遠くに住んでいて、冬のあいだはなかなか見に行けません。</p>
+          <p class="!mb-0">ニュースで「水道管が凍って破れた」と聞いて、心配になりました。<br>誰も住んでいない家でも、凍ることはありますか？<br>一戸建てとマンションで、気をつけることは違いますか？</p>
+        </div>
+
+        <h2>A. 冬の空き家は、水道管が凍りやすい家です</h2>
+        <p>はい、凍ることがあります。<br>むしろ、住んでいる家より凍りやすいといえます。</p>
+        <p>東京都水道局によると、水道管は<strong>気温がマイナス4℃以下</strong>になると凍りやすくなります。<br>風が当たる場所や日かげでは、マイナス4℃まで下がらなくても凍ることがあります。</p>
+        <p>空き家は暖房がなく、水も流れません。<br>そのため、なおさら凍りやすくなります。</p>
+        <p>気をつける場所は、一戸建てとマンションで少し違います。<br>ここからは、項目ごとに分けてお話しします。</p>
+
+        <h2>凍りやすい場所</h2>
+        <h3>一戸建ての場合</h3>
+        <ul>
+          <li><strong>庭や外の蛇口</strong>（立水栓など）</li>
+          <li><strong>外にむき出しの水道管</strong></li>
+          <li><strong>日が当たらない北側</strong>の水道管</li>
+          <li><strong>地面にあるメーターの箱</strong>の中</li>
+          <li><strong>外にある給湯器</strong></li>
+        </ul>
+        <h3>マンションの場合</h3>
+        <ul>
+          <li><strong>玄関わきの扉の中</strong>（水道メーターが入っているところ）で、管がむき出しになっている部分</li>
+          <li><strong>ベランダなど外にある給湯器</strong></li>
+        </ul>
+        <p>マンションでとくに気をつけたいのは、外の空気にふれやすいこの2か所です。</p>
+
+        <h2>凍って破れると、こんなことが起きます</h2>
+        <p>水は凍ると、体積がふえます。<br>そのため、水道管や蛇口が内側から押されて、ひびが入ったり破れたりします。</p>
+        <p>こわいのは、<strong>溶けたあと</strong>です。</p>
+        <h3>一戸建ての場合</h3>
+        <ul>
+          <li>破れたところから、水がもれ続ける</li>
+          <li>床や壁がぬれて、カビや腐れの原因になる</li>
+          <li>気づくまで、水道代がかかり続ける</li>
+        </ul>
+        <h3>マンションの場合</h3>
+        <ul>
+          <li>下の階の部屋まで、水がもれることがある</li>
+          <li>玄関の外の廊下まで、水が広がることがある</li>
+          <li>気づくまで、水道代がかかり続ける</li>
+        </ul>
+        <p>空き家は誰も見ていないので、<strong>気づくのが遅れやすい</strong>のが一番の心配です。</p>
+
+        <h2>持ち主ができること</h2>
+        <p>冬に家を空けるときは、次のことをしておくと安心です。</p>
+        <h3>一戸建て・マンション共通</h3>
+        <ol>
+          <li><strong>元栓（メーターのそばのバルブ）を閉めておく</strong><br>東京都水道局では、12月から3月上旬に数日間家を空けるときは、メーターの入った箱の中のバルブを閉めるようすすめています。<br>もし管が破れても、水がもれ続けるのを防げます。</li>
+          <li><strong>外にある給湯器は、説明書を確かめる</strong><br>給湯器は凍って傷みやすい機械です。<br>メーカーの説明書に、冬の備え方がのっています。</li>
+        </ol>
+        <h3>一戸建ての場合</h3>
+        <ol>
+          <li><strong>外にむき出しの水道管に、保温材を巻く</strong><br>市販の保温材のほか、毛布や発泡スチロールでもかまいません。<br>ヒモで留めて、ぬれないようにビニールテープを上から巻きます。<br>蛇口の根元まで、すきまなく巻くのがコツです。</li>
+          <li><strong>地面にあるメーターの箱の中に、布などを入れておく</strong><br>古い毛布や布切れを入れると、冷えにくくなります。</li>
+        </ol>
+        <h3>マンションの場合</h3>
+        <ol>
+          <li><strong>玄関わきの扉の中の、むき出しの管を保温する</strong><br>北九州市上下水道局は、マンションの玄関わきの扉の中にある水道メーターも、保温が必要だとしています。<br>福岡市水道局は、丸めた新聞紙をビニール袋に入れて詰め、タオルをかける方法を紹介しています。<br>寒い時期が過ぎたら取り出します。</li>
+          <li><strong>管理会社に、冬の決まりを聞いておく</strong><br>玄関わきの扉の中は、マンションのみんなで使う場所のこともあります。<br>物を入れる前に、管理会社に確かめておくと安心です。</li>
+        </ol>
+
+        <h2>凍ってしまったとき・破れてしまったとき</h2>
+        <h3>水が出ないとき（一戸建て・マンション共通）</h3>
+        <p>まず、蛇口は閉めておきます。</p>
+        <p>自然に溶けるのを待つか、凍ったところにタオルをかけて、<strong>人肌くらい（40℃ほど）のぬるま湯</strong>をゆっくりかけます。</p>
+        <p><strong>熱湯は絶対にかけないでください。</strong><br>急に熱いお湯をかけると、水道管や蛇口が破れることがあります。</p>
+        <h3>水がもれているとき：一戸建ての場合</h3>
+        <p>すぐに、メーターのそばのバルブを閉めて、水を止めます。</p>
+        <p>そのあと、水道工事店に修理を頼みます。<br>どこに頼めばよいかわからないときは、お住まいの地域の水道局のホームページで、相談の窓口が案内されています。</p>
+        <p>修理代は、持ち主と工事店とのあいだで決めるものです。<br>いくつかの工事店から見積もりをとり、工事の前に中身と金額を確かめておくと安心です。</p>
+        <h3>水がもれているとき：マンションの場合</h3>
+        <p>すぐに、玄関わきの扉の中のバルブを閉めて、水を止めます。</p>
+        <p>そのあと、<strong>管理会社に連絡</strong>しましょう。<br>下の階への水もれがないかも、あわせて確かめてもらいます。</p>
+        <p>修理を頼む工事店は、管理会社に相談しながら決めると安心です。</p>
+
+        <h2>遠くに住んでいるなら、管理代行という方法も</h2>
+        <p>「元栓を閉めたかどうか、自信がない」<br>「冬のあいだ、様子を見に行けない」</p>
+        <p>そんなときは、管理代行という方法があります。</p>
+        <p>空き家見守り舎では、月に1回、宅地建物取引士が家をまわり、次のことを行います。</p>
+        <ul>
+          <li>窓を開けての換気</li>
+          <li>水を流して、水道と排水口の様子を確かめる</li>
+          <li>郵便物の整理</li>
+          <li>建物の外まわり・家の中の目で見る点検</li>
+        </ul>
+        <p>まわったあとは、<strong>写真つきの報告書</strong>をお届けします。</p>
+        <p>冬の巡回では、蛇口や水道管まわりにもれやひびがないか、元栓の状態はどうかも確かめます。<br>マンションでは、玄関わきの扉の中のメーターまわりも見ます。<br>気になるところがあれば、写真でお知らせし、どうするかご相談します。</p>
+        <p>料金は、月額8,800円（税込）からです。</p>
+
+        <h2>まとめ</h2>
+        <ul>
+          <li>空き家の水道管は、水が流れず家も冷えたままなので、冬は凍りやすくなります。</li>
+          <li>一戸建ては外の蛇口や水道管、マンションは玄関わきの扉の中とベランダの給湯器に気をつけましょう。</li>
+          <li>凍ったら熱湯はかけず、ぬるま湯で。もれていたら、まず元栓を閉めます。マンションは管理会社にも連絡を。</li>
+        </ul>
+        <p>冬の空き家は、もれに気づくのが遅れがちです。<br>「うちは大丈夫かな」と気になったら、どうぞお気軽にご相談ください。</p>
+        <ul>
+          <li><strong>公式LINEで無料相談</strong>：ID @912chihk</li>
+          <li><strong><a href="../#contact">ホームページのお問い合わせフォーム</a></strong></li>
+        </ul>
+
+        <h2>出典・ご留意事項</h2>
+        <ul class="sources">
+          <li>東京都水道局「<a href="https://www.waterworks.metro.tokyo.lg.jp/kurashi/trouble/touketsu" target="_blank" rel="noopener noreferrer">水道管の凍結について</a>」</li>
+          <li>東京都水道局「<a href="https://www.waterworks.metro.tokyo.lg.jp/documents/d/waterworks/nakano_202412" target="_blank" rel="noopener noreferrer">地域水道ニュース（2024年12月）防寒対策</a>」</li>
+          <li>横浜市水道局「<a href="https://www.city.yokohama.lg.jp/kurashi/sumai-kurashi/suido-gesui/suido/faq/kanpa.html" target="_blank" rel="noopener noreferrer">寒波による水道管の凍結・破裂について</a>」</li>
+          <li>北九州市上下水道局「<a href="https://www.city.kitakyushu.lg.jp/suidou/s00800007.html" target="_blank" rel="noopener noreferrer">水道管の凍結についての案内</a>」</li>
+          <li>福岡市水道局「<a href="https://www.city.fukuoka.lg.jp/mizu/sessui/documents/me-ta-bokkusunoboukanntaisaku.pdf" target="_blank" rel="noopener noreferrer">メーターボックスの防寒対策</a>」</li>
+        </ul>
+        <p class="note">本記事は一般的な情報提供を目的としたものです。記載内容は作成時点（2026年12月）の情報に基づいています。水道管の場所や元栓の位置は家によって違います。修理や費用については、お住まいの地域の水道局や水道工事店にご確認ください。ご相談内容は、よくあるお悩みをもとにした例です。</p>
+      </div>
+    <div class="mt-10 bg-forest text-white rounded-2xl p-6 sm:p-8 text-center shadow-md">
+      <p class="font-serif-jp font-bold text-lg sm:text-xl mb-2">空き家のこと、気軽にご相談ください</p>
+      <p class="text-sm text-white/85 mb-5">まだ何も決めていなくても大丈夫です。交通費を含めたお見積りだけでもお出しします。</p>
+      <div class="flex flex-col sm:flex-row gap-3 justify-center">
+        <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line px-6 py-3 text-sm"><i class="fa-brands fa-line text-lg"></i><span>公式LINEで無料相談</span></a>
+        <a href="../#contact" class="btn-cta px-6 py-3 text-sm"><i class="fa-regular fa-envelope"></i><span>お問い合わせフォーム</span></a>
+      </div>
+    </div>
+    </article>
+    <div class="mt-8 bg-white rounded-2xl border border-gold-light/60 p-5 sm:p-6 shadow-sm">
+      <p class="text-xs text-terracotta font-bold tracking-widest mb-2">ほかのコラムも読む</p>
+      <a href="mansion-kushitsu.html" class="block font-serif-jp font-bold text-forest hover:underline mb-2">【空き家相談Q&amp;A】投資用マンションを空室のままにしていい？｜空き部屋のリスクと対策</a>
+      <a href="souzoku-jikka-enpou.html" class="font-serif-jp font-bold text-forest hover:underline">【空き家相談Q&amp;A】相続した実家が遠方で管理できない｜放置するとどうなる？</a>
+    </div>
+    <div class="mt-6 text-center"><a href="../columns/" class="text-sm text-forest font-bold hover:underline"><i class="fa-solid fa-arrow-left mr-1"></i>コラム一覧へ戻る</a></div>
+  </div>
+</main>
+<footer class="bg-forest-dark text-white/85 pt-14 pb-24 sm:pb-12 border-t border-gold/30">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-10 border-b border-white/15">
+      <div class="md:col-span-6">
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-10 h-10 rounded-lg bg-white flex items-center justify-center shrink-0"><img src="../assets/logo.png" alt="" width="32" height="32" class="w-8 h-8"></div>
+          <div>
+            <span class="block text-[11px] text-gold-light tracking-wider">宅建士による空き家見守り・巡回管理</span>
+            <span class="font-serif-jp text-xl font-bold text-white tracking-wider">空き家見守り舎</span>
+          </div>
+        </div>
+        <p class="text-xs sm:text-sm text-white/75 leading-relaxed mb-4 max-w-md">大切な思い出の詰まったご自宅を、国家資格「宅地建物取引士」の目で丁寧に見守ります。定期巡回から将来の不動産活用まで、安心してお任せください。</p>
+      </div>
+      <div class="md:col-span-3">
+        <h4 class="font-serif-jp font-bold text-white text-sm mb-4">メニュー</h4>
+        <ul class="space-y-2.5 text-xs sm:text-sm text-white/75">
+          <li><a href="../" class="hover:text-gold-light transition">トップページ</a></li>
+          <li><a href="../#services" class="hover:text-gold-light transition">サービス内容・巡回メニュー</a></li>
+          <li><a href="../#pricing" class="hover:text-gold-light transition">料金プラン</a></li>
+          <li><a href="../#faq" class="hover:text-gold-light transition">よくある質問</a></li>
+          <li><a href="../columns/" class="hover:text-gold-light transition">コラム（空き家相談Q&amp;A）</a></li>
+          <li><a href="../zh/" lang="zh-Hans" class="hover:text-gold-light transition">中文（中国語のご案内）</a></li>
+        </ul>
+      </div>
+      <div class="md:col-span-3">
+        <h4 class="font-serif-jp font-bold text-white text-sm mb-4">ご相談・お問い合わせ</h4>
+        <div class="space-y-3">
+          <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line w-full py-3 px-4 text-sm shadow-none"><i class="fa-brands fa-line text-lg"></i><span>公式LINEで相談</span></a>
+          <a href="../#contact" class="btn-cta w-full py-3 px-4 text-sm shadow-none"><i class="fa-regular fa-envelope"></i><span>Web無料お見積り</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="pt-6 text-center text-xs text-white/60"><p>&copy; <span id="current-year"></span> 空き家見守り舎（あきやみまもりしゃ） All Rights Reserved.</p></div>
+  </div>
+</footer>
+
+<div class="sm:hidden fixed bottom-0 left-0 right-0 z-40 bg-white/95 backdrop-blur-sm border-t border-gold-light p-2.5 shadow-lg grid grid-cols-2 gap-2.5" style="padding-bottom:calc(.625rem + env(safe-area-inset-bottom,0px))">
+  <a href="https://line.me/R/ti/p/%40912chihk" target="_blank" rel="noopener noreferrer" class="btn-line py-3 text-xs shadow-sm gap-1.5"><i class="fa-brands fa-line text-lg"></i><span>LINEで気軽相談</span></a>
+  <a href="../#contact" class="btn-cta py-3 text-xs shadow-sm gap-1.5"><i class="fa-regular fa-envelope text-sm"></i><span>無料お見積り</span></a>
+</div>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  document.getElementById('current-year').textContent = new Date().getFullYear();
+  const menu = document.getElementById('mobile-menu');
+  document.getElementById('mobile-menu-btn').addEventListener('click', () => menu.classList.toggle('hidden'));
+});
+</script>
+
+</body>
+</html>
