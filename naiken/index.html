@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>内見おまかせ舎｜賃貸の内見代行（秋葉原近郊・目黒近郊）</title>
+<meta name="description" content="遠方や海外からお部屋を探す方に代わって、宅地建物取引士の代表が賃貸のお部屋を見学し、写真・動画・LINEビデオ通話でご報告します。秋葉原近郊・目黒近郊。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@500;700;900&family=Noto+Sans+JP:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#f6fbfe,#0f1a21);
+--card:light-dark(#ffffff,#172631);
+--ink:light-dark(#1b2a33,#e6f2f8);
+--sub:light-dark(#4f6470,#a9c1ce);
+--main:light-dark(#1f84ba,#6cc4ee);
+--mainbg:light-dark(#3a9fd6,#1d5a7c);
+--onmain:#fff;--chip:light-dark(#1f84ba,#2a7aa6);
+--sun:#ffc94a;
+--line:light-dark(#d3e8f3,#2c4352);
+--soft:light-dark(#e6f4fb,#1c3140)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.85 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,.brand{font-family:"Zen Maru Gothic","Noto Sans JP",sans-serif;line-height:1.3;margin:0}
+h2{font-size:clamp(26px,6vw,36px);font-weight:900;margin-bottom:.6em}
+h3{font-size:20px;font-weight:700}
+p{margin:.5em 0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+section{padding:56px 0}
+.note{font-size:13px;color:var(--sub)}
+.sample{background:var(--sun);color:#1b2a33;font-size:14px;text-align:center;padding:6px 12px}
+
+/* header */
+header{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:12px;justify-content:space-between;min-height:60px;flex-wrap:wrap}
+.brand{font-size:22px;font-weight:900;color:var(--main);text-decoration:none}
+.brand small{display:block;font-size:12px;font-weight:500;color:var(--sub);font-family:"Noto Sans JP",sans-serif}
+nav{display:flex;gap:4px;overflow-x:auto}
+nav a{flex:none;text-decoration:none;font-size:15px;padding:10px 10px;border-radius:8px}
+nav a:hover,nav a:focus-visible{background:var(--soft)}
+@media(max-width:640px){nav{width:100%;padding-bottom:6px}nav a{font-size:14px;padding:8px 10px;background:var(--soft)}}
+
+/* hero */
+.hero{background:var(--mainbg);color:var(--onmain);padding:40px 0 0}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:end}
+.hero h1{font-size:clamp(34px,8vw,52px);font-weight:900;line-height:1.15}
+.hero p.lead{font-size:18px;margin:16px 0 22px}
+.hero .txt{padding-bottom:44px}
+.btns{display:flex;gap:10px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:999px;font-weight:700;text-decoration:none;font-size:17px;border:0;cursor:pointer;font-family:inherit}
+.btn.y{background:var(--sun);color:#1b2a33}
+.btn.w{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn:focus-visible{outline:3px solid var(--sun);outline-offset:3px}
+.hero svg{width:100%;height:auto;display:block}
+.badge{display:inline-block;background:rgba(255,255,255,.18);border-radius:999px;padding:4px 14px;font-size:14px;margin-bottom:14px}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.hero .txt{padding-bottom:8px}.hero svg{max-width:420px;margin:0 auto}}
+
+/* can / cannot */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px}
+.box ul{margin:.4em 0 0;padding-left:1.2em}
+.box li{margin:.3em 0}
+.box.ok h3{color:var(--main)}
+.box.no{background:var(--soft)}
+
+/* report ways */
+.ways{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+.way{background:var(--card);border-radius:18px;padding:22px;border:1px solid var(--line)}
+.way .ic{width:56px;height:56px;border-radius:16px;background:var(--soft);display:grid;place-items:center;margin-bottom:10px}
+.way .ic svg{width:32px;height:32px}
+.way .good{color:var(--main);font-weight:700}
+.shoot{margin-top:18px;background:var(--soft);border-radius:18px;padding:18px 22px}
+
+/* price */
+.pricebg{background:var(--soft)}
+.plans{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:8px}
+.plan{background:var(--card);border-radius:20px;padding:24px 22px;border:2px solid var(--line);display:flex;flex-direction:column}
+.plan.pick{border-color:var(--main)}
+.plan .tag{align-self:flex-start;background:var(--chip);color:#fff;font-size:13px;border-radius:999px;padding:2px 12px;margin-bottom:8px}
+.plan .yen{font-family:"Zen Maru Gothic",sans-serif;font-size:40px;font-weight:900;line-height:1.2;margin:8px 0 4px}
+.plan .yen span{font-size:16px;font-weight:700}
+.plan ul{padding-left:1.2em;margin:.5em 0 0}
+.extra{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px}
+.extra div{background:var(--card);border-radius:14px;padding:14px 18px;border:1px solid var(--line)}
+.extra b{display:block}
+
+/* check list */
+.checks{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px;padding:0;list-style:none;margin:0}
+.checks li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px 12px 48px;position:relative}
+.checks li::before{content:"✓";position:absolute;left:14px;top:13px;width:24px;height:24px;border-radius:50%;background:var(--chip);color:#fff;font-size:14px;font-weight:700;line-height:24px;text-align:center}
+
+/* steps */
+.steps{list-style:none;padding:0;margin:0;display:grid;gap:12px}
+.steps li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;align-items:start;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px}
+.steps .n{width:52px;height:52px;border-radius:50%;background:var(--chip);color:#fff;font:900 22px "Zen Maru Gothic",sans-serif;display:grid;place-items:center}
+.steps b{display:block;font-size:18px}
+
+/* about */
+.about{background:var(--mainbg);color:#fff}
+.about .wrap{display:grid;grid-template-columns:120px minmax(0,1fr);gap:24px;align-items:center}
+.about svg{width:120px;height:120px}
+@media(max-width:560px){.about .wrap{grid-template-columns:minmax(0,1fr)}.about svg{width:96px;height:96px}}
+
+/* faq */
+details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+summary{cursor:pointer;padding:16px 18px;font-weight:700;list-style:none;min-height:44px}
+summary::-webkit-details-marker{display:none}
+summary::before{content:"Q. ";color:var(--main);font-family:"Zen Maru Gothic",sans-serif;font-weight:900}
+details[open] summary{border-bottom:1px solid var(--line)}
+details p{padding:4px 18px 14px;margin:0}
+
+/* form */
+form{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;display:grid;gap:16px}
+.row2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+label{display:block;font-weight:700;font-size:16px;margin-bottom:6px}
+label .req{background:var(--chip);color:#fff;font-size:12px;border-radius:6px;padding:1px 6px;margin-left:6px;font-weight:500}
+input,select,textarea{width:100%;font:16px/1.5 "Noto Sans JP",sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px}
+textarea{min-height:110px}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--main);outline-offset:1px}
+.done{display:none;background:var(--soft);border-radius:14px;padding:16px 18px;font-weight:700}
+.done.show{display:block}
+
+/* report sample */
+.rep{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:0 6px 24px rgba(27,42,51,.08)}
+.rep .rh{border-bottom:2px solid var(--main);padding-bottom:10px;margin-bottom:14px}
+.rep .rh h3{font-size:22px}
+.rep .meta{color:var(--sub);font-size:15px}
+.rep h4{font:700 18px "Zen Maru Gothic",sans-serif;margin:22px 0 8px;color:var(--main)}
+.rep ul{margin:0;padding-left:1.2em}
+.rep li{margin:.3em 0}
+.eval{width:100%;border-collapse:collapse;font-size:15px}
+.eval th,.eval td{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.eval th{font-weight:700;background:var(--soft)}
+.eval td:last-child,.eval th:last-child{text-align:center;width:3em;font-weight:700}
+.eval td:first-child{white-space:nowrap}
+.gal{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+.gal figure{flex:0 0 min(78%,300px);scroll-snap-align:start;margin:0}
+.gal img{width:100%;aspect-ratio:353/331;object-fit:cover;border-radius:12px;display:block;background:var(--soft)}
+.gal figcaption{font-size:14px;color:var(--sub);margin-top:4px}
+.galbtn{display:flex;gap:8px;justify-content:flex-end;margin-top:6px}
+.galbtn button{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);font-size:20px;cursor:pointer}
+.galbtn button:focus-visible{outline:3px solid var(--main)}
+
+footer{background:#1b2a33;color:#e6f2f8;padding:36px 0 44px;font-size:15px}
+footer .brand{color:#9fd8f5}
+footer p{margin:.3em 0}
+</style>
+</head>
+<body>
+
+
+<header>
+<div class="wrap">
+<a class="brand" href="#top">内見おまかせ舎<small>賃貸の内見代行</small></a>
+<nav aria-label="ページ内のご案内">
+<a href="#ways">報告のしかた</a>
+<a href="#report">報告書の見本</a>
+<a href="#price">料金</a>
+<a href="#flow">ご利用の流れ</a>
+<a href="#faq">よくある質問</a>
+<a href="#contact">お問い合わせ</a>
+</nav>
+</div>
+</header>
+
+<main id="top">
+<section class="hero">
+<div class="wrap">
+<div class="txt">
+<span class="badge">遠方・海外からのお部屋さがしに</span>
+<h1>お部屋の内見、<br>代わりに行って<br>見てきます。</h1>
+<p class="lead">引っ越し先の下見に行けない方のための、1回ずつお願いできる内見代行です。宅地建物取引士の資格を持つ代表が伺い、LINEのビデオ通話か、撮った動画でお部屋の様子をお伝えします。</p>
+<div class="btns">
+<a class="btn y" href="#contact">お問い合わせ</a>
+<a class="btn w" href="#price">料金を見る</a>
+</div>
+</div>
+<svg viewBox="0 0 420 360" role="img" aria-label="お部屋の中でスマホを持ち、ビデオ通話で遠くの人にお部屋を見せているイラスト">
+<rect x="0" y="40" width="420" height="320" fill="#eef8fd"/>
+<rect x="0" y="290" width="420" height="70" fill="#cfe7f4"/>
+<rect x="34" y="78" width="140" height="150" rx="6" fill="#bfe3f2" stroke="#1b2a33" stroke-width="5"/>
+<line x1="104" y1="78" x2="104" y2="228" stroke="#1b2a33" stroke-width="5"/>
+<line x1="34" y1="153" x2="174" y2="153" stroke="#1b2a33" stroke-width="5"/>
+<circle cx="146" cy="108" r="14" fill="#ffc94a"/>
+<rect x="24" y="226" width="160" height="12" rx="4" fill="#1b2a33"/>
+<rect x="300" y="96" width="92" height="196" rx="6" fill="#9ccbe4" stroke="#1b2a33" stroke-width="5"/>
+<circle cx="378" cy="198" r="6" fill="#1b2a33"/>
+<path d="M222 292c-6-60 2-110 24-128 14-12 40-12 54 0 22 18 30 68 24 128z" fill="#1b2a33"/>
+<circle cx="273" cy="128" r="30" fill="#f6c7a8" stroke="#1b2a33" stroke-width="5"/>
+<path d="M243 120c4-24 54-28 60 0-14-8-40-8-60 0z" fill="#1b2a33"/>
+<path d="M300 200c22-6 40-22 46-44" fill="none" stroke="#f6c7a8" stroke-width="16" stroke-linecap="round"/>
+<g transform="rotate(-8 340 120)">
+<rect x="306" y="62" width="70" height="120" rx="12" fill="#1b2a33"/>
+<rect x="312" y="74" width="58" height="92" rx="6" fill="#1f84ba"/>
+<circle cx="341" cy="108" r="14" fill="#f6c7a8"/>
+<path d="M321 150c4-18 36-18 40 0z" fill="#fff"/>
+<rect x="350" y="80" width="16" height="22" rx="3" fill="#eef8fd"/>
+</g>
+<path d="M378 52c10 6 16 16 16 28M388 40c16 10 24 26 24 42" fill="none" stroke="#ffc94a" stroke-width="6" stroke-linecap="round"/>
+<text x="210" y="336" font-family="Zen Maru Gothic, sans-serif" font-size="17" font-weight="700" fill="#1b2a33" text-anchor="middle">「窓の外も見せて」にも、その場でお応え</text>
+</svg>
+</div>
+</section>
+
+<section id="can">
+<div class="wrap">
+<h2>できること・できないこと</h2>
+<div class="two">
+<div class="box ok">
+<h3>できること</h3>
+<ul>
+<li>お客さまが予約したお部屋に、代わりに伺って見てくること</li>
+<li>お部屋の中・建物・まわりの様子を、ビデオ通話や動画・写真でお伝えすること</li>
+<li>お客さまが気になる点を、その場で確かめること（日当たり、音、においなど）</li>
+</ul>
+</div>
+<div class="box no">
+<h3>できないこと</h3>
+<ul>
+<li>お部屋のご紹介や、おすすめのお部屋さがし</li>
+<li>申し込み・契約のお手続きや、その取り次ぎ</li>
+<li>家賃などの条件の話し合い</li>
+</ul>
+<p class="note">このサービスは「内見とご報告」だけを行います。お申し込みや契約は、お客さまから不動産会社へ直接お願いします。</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="ways" style="padding-top:0">
+<div class="wrap">
+<h2>ご報告のしかたは2通り</h2>
+<div class="ways">
+<div class="way">
+<div class="ic"><svg viewBox="0 0 32 32"><rect x="3" y="8" width="18" height="16" rx="3" fill="#1f84ba"/><path d="M21 14l8-5v14l-8-5z" fill="#1f84ba"/></svg></div>
+<h3>LINEのビデオ通話でつなぐ</h3>
+<p>お部屋から通話でつないで、一緒に見ていただきます。「収納の中を見せて」「窓の外は？」など、その場でご希望にお応えします。</p>
+<p class="good">その場で聞けるので安心です</p>
+<p class="note">電波の弱いお部屋では、映像が止まることがあります。そのときは撮った動画もあとでお送りします。</p>
+</div>
+<div class="way">
+<div class="ic"><svg viewBox="0 0 32 32"><rect x="4" y="6" width="24" height="20" rx="3" fill="none" stroke="#1f84ba" stroke-width="3"/><path d="M13 11l8 5-8 5z" fill="#1f84ba"/></svg></div>
+<h3>撮った動画をあとで送る</h3>
+<p>お部屋をすみずみまで撮影し、写真と気づいたことのメモを添えてお送りします。時間を合わせなくてよいので、海外の方にもおすすめです。</p>
+<p class="good">何度でも見返せます</p>
+</div>
+</div>
+<div class="shoot">
+<b>撮影について</b>
+<p>撮影の前に、ご案内してくださる不動産会社に許可をいただきます。動画の撮影ができない場合は、写真とメモでご報告します。</p>
+</div>
+</div>
+</section>
+
+<section id="report" class="pricebg">
+<div class="wrap">
+<h2>報告書の見本</h2>
+<p>内見のあとは、こんな報告書をお送りします。見たままを、写真と言葉でお伝えします。</p>
+<div class="rep">
+<div class="rh">
+<h3>内見報告書｜サンプルハイツ 302号室</h3>
+<p class="meta">2027年1月12日（火）午後2時〜2時30分 · 内見おまかせ舎</p>
+<p class="note">これは見本です。物件名・内容は架空のもので、写真はAIで作ったイメージです。</p>
+</div>
+<h4>ひとことで言うと</h4>
+<ul>
+<li>お部屋は明るく、きれいに使われています。日当たりはとてもよいです。</li>
+<li>南側の空き地に「5階建てマンション 2027年夏完成予定」の看板がありました。完成すると日当たりが減るかもしれません。</li>
+<li>1階が居酒屋です。お部屋の中では、窓を閉めると外の音はほとんど聞こえませんでした。</li>
+</ul>
+<h4>お部屋の中</h4>
+<p class="note">◎とてもよい　○ふつう　△気になる</p>
+<table class="eval"><thead><tr><th>見たところ</th><th>ようす</th><th>評価</th></tr></thead><tbody><tr><td>間取り</td><td>図面どおり。リビング約10畳、寝室約6畳</td><td>○</td></tr><tr><td>日当たり</td><td>南向き。午後2時でリビングの奥まで日が入る</td><td>◎</td></tr><tr><td>におい</td><td>気になるにおいはなし</td><td>○</td></tr><tr><td>音</td><td>窓を閉めると車の音はほぼ聞こえない</td><td>○</td></tr><tr><td>キッチン</td><td>ガスコンロ2口。シンクに小さな傷</td><td>○</td></tr><tr><td>お風呂</td><td>浴室乾燥機あり。換気扇の音が少し大きい</td><td>△</td></tr><tr><td>トイレ・洗面所</td><td>温水洗浄便座あり。洗面台はきれい</td><td>○</td></tr><tr><td>床・壁</td><td>リビングの床に小さなへこみ1か所</td><td>△</td></tr><tr><td>スマホの電波</td><td>全部の部屋でよく入る</td><td>◎</td></tr></tbody></table>
+<div style="margin-top:14px"><div class="gal" id="g1" tabindex="0" aria-label="写真"><figure><img src="report/photo01.jpg" alt="洋室（リビング）" loading="lazy" width="353" height="331"><figcaption>写真1　洋室（リビング）</figcaption></figure><figure><img src="report/photo02.jpg" alt="洋室" loading="lazy" width="353" height="331"><figcaption>写真2　洋室</figcaption></figure><figure><img src="report/photo03.jpg" alt="キッチン" loading="lazy" width="353" height="331"><figcaption>写真3　キッチン</figcaption></figure><figure><img src="report/photo04.jpg" alt="浴室" loading="lazy" width="353" height="331"><figcaption>写真4　浴室</figcaption></figure><figure><img src="report/photo05.jpg" alt="トイレ" loading="lazy" width="353" height="331"><figcaption>写真5　トイレ</figcaption></figure><figure><img src="report/photo06.jpg" alt="洗面所と洗濯機置き場" loading="lazy" width="353" height="331"><figcaption>写真6　洗面所と洗濯機置き場</figcaption></figure><figure><img src="report/photo07.jpg" alt="玄関とくつ箱" loading="lazy" width="353" height="331"><figcaption>写真7　玄関とくつ箱</figcaption></figure><figure><img src="report/photo08.jpg" alt="寝室とクローゼット" loading="lazy" width="353" height="331"><figcaption>写真8　寝室とクローゼット</figcaption></figure><figure><img src="report/photo09.jpg" alt="バルコニー" loading="lazy" width="353" height="331"><figcaption>写真9　バルコニー</figcaption></figure></div><div class="galbtn"><button type="button" data-g="g1" data-d="-1" aria-label="前の写真">‹</button><button type="button" data-g="g1" data-d="1" aria-label="次の写真">›</button></div></div>
+<h4>まわりのようす</h4>
+<ul>
+<li>南側の空き地に、5階建てマンションの建設予定の看板があります。</li>
+<li>1階は居酒屋です。</li>
+<li>駅までは歩いて9分でした。</li>
+</ul>
+<div style="margin-top:14px"><div class="gal" id="g2" tabindex="0" aria-label="写真"><figure><img src="report/photo10.jpg" alt="窓からの眺め" loading="lazy" width="353" height="331"><figcaption>写真10　窓からの眺め</figcaption></figure><figure><img src="report/photo11.jpg" alt="建物の外観" loading="lazy" width="353" height="331"><figcaption>写真11　建物の外観</figcaption></figure><figure><img src="report/photo12.jpg" alt="共用廊下" loading="lazy" width="353" height="331"><figcaption>写真12　共用廊下</figcaption></figure></div><div class="galbtn"><button type="button" data-g="g2" data-d="-1" aria-label="前の写真">‹</button><button type="button" data-g="g2" data-d="1" aria-label="次の写真">›</button></div></div>
+<p class="note" style="margin-top:14px">決めるのはお客さまです。判断の材料として、見たままをお伝えします。</p>
+</div>
+</div>
+</section>
+
+<section id="price">
+<div class="wrap">
+<h2>料金</h2>
+<p>お部屋1件ごとの料金です。お支払いは<b>前払い</b>で、PayPayか銀行振込でお願いします。</p>
+<div class="plans">
+<div class="plan">
+<h3>写真と報告書</h3>
+<div class="yen">7,700<span>円</span></div>
+<ul><li>お部屋・建物・まわりの写真</li><li>見たことをまとめた報告書</li></ul>
+</div>
+<div class="plan">
+<h3>動画つき</h3>
+<div class="yen">8,800<span>円</span></div>
+<ul><li>写真と報告書</li><li>お部屋の中を撮った動画</li></ul>
+</div>
+<div class="plan pick">
+<span class="tag">いちばん安心</span>
+<h3>ビデオ通話つき</h3>
+<div class="yen">11,000<span>円</span></div>
+<ul><li>LINEのビデオ通話で一緒に内見</li><li>写真と報告書</li><li>通話がとぎれたときは動画もお送りします</li></ul>
+</div>
+</div>
+<div class="extra">
+<div><b>同じ日に2件目から</b>1件ふえるごとに、写真と報告書 5,500円／動画つき 6,000円／ビデオ通話つき 7,500円</div>
+<div><b>交通費</b>実際にかかった電車・バス代。交通費は秋葉原からの交通費になります。</div>
+<div><b>対応エリア</b>秋葉原近郊・目黒近郊（ほかの地域はご相談ください）</div>
+</div>
+<p class="note">料金はすべて税込です。</p>
+<div class="shoot" id="cancel" style="margin-top:22px">
+<b>キャンセルについて</b>
+<ul style="margin:8px 0 0;padding-left:1.2em">
+<li>内見日の2日前まで：全額お返しします。</li>
+<li>内見日の前日：料金の半分をお返しします。</li>
+<li>内見日の当日：お返しはありません。</li>
+<li>お部屋がほかの方に決まった、または不動産会社が内見を取りやめた場合：全額お返しします。別のお部屋に変えることもできます。</li>
+<li>こちらの都合（病気など）で伺えない場合：全額お返しします。</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section id="check">
+<div class="wrap">
+<h2>見てくるところ</h2>
+<p>写真だけではわかりにくいところを、しっかり確かめてきます。ほかに気になる点があれば、お問い合わせのときにお知らせください。</p>
+<ul class="checks">
+<li>日当たりと、窓からの眺め</li>
+<li>キッチン・お風呂・トイレの様子</li>
+<li>収納の広さ</li>
+<li>携帯電話の電波</li>
+<li>まわりの音やにおい</li>
+<li>ゴミ置き場・郵便受け・廊下</li>
+<li>駅からお部屋までの道のり</li>
+<li>近くのお店</li>
+</ul>
+</div>
+</section>
+
+<section id="flow" style="padding-top:0">
+<div class="wrap">
+<h2>ご利用の流れ</h2>
+<ol class="steps">
+<li><span class="n">1</span><div><b>お問い合わせ</b>下のLINEから、お部屋の名前や住所、ご希望の日をお送りください。</div></li>
+<li><span class="n">2</span><div><b>内見の予約</b>お客さまから不動産会社に内見の予約をして、「代わりに見学する者が伺います」とお伝えください。そのとき、代わりに見学する者の名前もお伝えください。名前は、お問い合わせへのお返事でお知らせします。</div></li>
+<li><span class="n">3</span><div><b>お見積りとお支払い</b>LINEで料金と日時をお知らせします。PayPayか銀行振込で前払いをお願いします。</div></li>
+<li><span class="n">4</span><div><b>内見の日</b>現地に伺います。ビデオ通話つきの方は、お約束の時間にLINEでおつなぎします。内見時間は、たいていの業者さんでは、お部屋の滞在時間が最大でも30分程度になります。</div></li>
+<li><span class="n">5</span><div><b>ご報告</b>写真・動画・メモをお送りします。</div></li>
+</ol>
+</div>
+</section>
+
+<section class="about">
+<div class="wrap">
+<svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#eef8fd"/><circle cx="60" cy="48" r="22" fill="#f6c7a8" stroke="#1b2a33" stroke-width="4"/><path d="M38 44c2-22 42-24 44 0-12-8-32-8-44 0z" fill="#1b2a33"/><path d="M22 108c4-26 22-36 38-36s34 10 38 36z" fill="#1f84ba"/><rect x="66" y="84" width="22" height="14" rx="3" fill="#ffc94a"/></svg>
+<div>
+<h2 style="margin-bottom:.3em">代表について</h2>
+<p>代表は宅地建物取引士の資格を持っています。お部屋を見るときに確かめたほうがよいところを知っているので、はじめてのお部屋さがしの方も安心してお任せください。</p>
+<p class="note" style="color:#e3f4fd">代表：宅地建物取引士</p>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+<h2>よくある質問</h2>
+<details><summary>お部屋さがしも手伝ってもらえますか？</summary><p>ごめんなさい、お部屋のご紹介やお申し込みの取り次ぎはしていません。お部屋はお客さまご自身で決めて、内見の予約をしていただいたうえでお任せください。</p></details>
+<details><summary>海外からでも頼めますか？</summary><p>はい。LINEでやりとりできれば、どこからでもお申し込みいただけます。時差がある方には「撮った動画をあとで送る」方法がおすすめです。</p></details>
+<details><summary>ビデオ通話はどれくらいの時間ですか？</summary><p>お部屋1件につき、30分くらいが目安です。</p></details>
+<details><summary>報告はいつ届きますか？</summary><p>写真と動画は、内見した日の次の日までにお送りします。</p></details>
+<details><summary>撮影ができなかったらどうなりますか？</summary><p>不動産会社から撮影の許可がいただけなかったときは、写真とメモでご報告します。</p></details>
+<details><summary>キャンセルはできますか？</summary><p>できます。2日前までは全額、前日は半分をお返しします。当日はお返しできません。くわしくは<a href="#cancel">料金の下の「キャンセルについて」</a>をご覧ください。</p></details>
+</div>
+</section>
+
+<section id="contact" class="pricebg">
+<div class="wrap">
+<h2>お問い合わせ</h2>
+<p>お問い合わせは、LINEでお受けしています。下のボタンから友だち追加をして、次のことをお送りください。わかる範囲でかまいません。</p>
+<ul class="checks" style="margin:14px 0 20px">
+<li>お部屋の名前（例：〇〇マンション 302号室）</li>
+<li>お部屋の住所</li>
+<li>ご案内の不動産会社と、担当者のお名前</li>
+<li>内見のご希望日時</li>
+<li>ご希望のプラン（写真と報告書・動画つき・ビデオ通話つき）</li>
+<li>お名前・年齢</li>
+<li>見てきてほしいところ・ご質問</li>
+</ul>
+<a class="btn" href="https://line.me/R/ti/p/@993tslxx" target="_blank" rel="noopener" style="background:#06c755;color:#fff">LINEで友だち追加する</a>
+<p class="note" style="margin-top:10px">いただいた内容は、このご依頼のためだけに使います。</p>
+</div>
+</section>
+<section id="law" style="padding-top:24px">
+<div class="wrap">
+<h2 style="font-size:20px">特定商取引法にもとづく表示</h2>
+<table class="eval" style="font-size:15px">
+<tbody>
+<tr><th>販売事業者</th><td>内見おまかせ舎</td></tr>
+<tr><th>代表者・所在地・電話番号</th><td>お求めがあれば、すぐにお知らせします。LINEでご連絡ください。</td></tr>
+<tr><th>連絡先</th><td><a href="#contact">LINE（お問い合わせの欄）</a></td></tr>
+<tr><th>料金</th><td><a href="#price">料金の欄</a>のとおりです（税込）。</td></tr>
+<tr><th>料金のほかにかかるお金</th><td>交通費（秋葉原からの電車・バス代）</td></tr>
+<tr><th>お支払いの方法</th><td>PayPay・銀行振込</td></tr>
+<tr><th>お支払いの時期</th><td>内見の前に、前払いでお願いします。</td></tr>
+<tr><th>サービスの時期</th><td>お約束した日時に内見をします。写真・動画・報告書は内見のあとにお送りします。</td></tr>
+<tr><th>キャンセル</th><td><a href="#cancel">料金の下の「キャンセルについて」</a>のとおりです。</td></tr>
+</tbody>
+</table>
+</div>
+</section>
+</main>
+
+<footer>
+<div class="wrap">
+<p class="brand" style="font-size:22px">内見おまかせ舎</p>
+<p>賃貸の内見代行（内見とご報告のみ）</p>
+<p>代表：宅地建物取引士</p>
+<p>お支払い：PayPay・銀行振込（前払い）</p>
+<p><a href="#law" style="color:inherit">特定商取引法にもとづく表示</a></p>
+</div>
+</footer>
+
+<script>
+{
+document.querySelectorAll('.galbtn button').forEach(b=>b.addEventListener('click',()=>{
+const g=document.getElementById(b.dataset.g),w=g.querySelector('figure').offsetWidth+12;
+g.scrollBy({left:w*Number(b.dataset.d),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+}));
+document.querySelectorAll('.gal').forEach(g=>g.addEventListener('keydown',e=>{
+if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();const w=g.querySelector('figure').offsetWidth+12;g.scrollBy({left:e.key==='ArrowRight'?w:-w})}
+}));
+}
+</script>
+</body>
+</html>
